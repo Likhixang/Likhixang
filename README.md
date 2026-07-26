@@ -8,5 +8,5 @@
 khixang — infra · backend · tooling
 ```
 
-<small>bonsai by <a href="https://github.com/orijitghosh/kodama">kodama</a> · driven by <a href="https://hermes-agent.nousresearch.com">hermes</a> · [edit](https://github.com/Likhixang/Likhixang)</small>
+<small>bonsai by <a href="https://github.com/orijitghosh/kodama">kodama</a> · [edit](https://github.com/Likhixang/Likhixang)</small>
 
